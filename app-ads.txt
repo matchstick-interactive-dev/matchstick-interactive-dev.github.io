@@ -1,0 +1,3 @@
+# Matchstick Interactive - Core Meltdown
+# Pendiente: pegar aqui la linea real de Google AdMob en Fase 3
+# Formato: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
